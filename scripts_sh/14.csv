@@ -1,0 +1,3 @@
+usuari, shell, home, email
+newuser, /bin/bash, /home/newuser, newuser@gmail.com
+xavier, /bin/bash, /home/xavier, xavier@gmail.com
